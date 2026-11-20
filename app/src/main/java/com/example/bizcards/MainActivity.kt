@@ -1,5 +1,15 @@
 package com.example.bizcards
 
+/*
+ * BizCards - MainActivity.kt
+ *
+ * This file holds the app's two screens and the navigation between them.
+ *  - BizCardsApp:    opens the database, reads the cards and decides which screen shows.
+ *  - DeckListScreen: shows all cards and a form to add a new card.
+ *  - StudyScreen:    shows one card at a time, flips it, and keeps a score.
+ * The cards themselves are saved by Room (see CardDatabase.kt).
+ */
+
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -43,11 +53,13 @@ import kotlinx.coroutines.launch
 
 /** The single activity that hosts the whole app. */
 class MainActivity : ComponentActivity() {
+    // Starts the app and shows the BizCards screen
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
             BizCardsTheme {
+
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     BizCardsApp(modifier = Modifier.padding(innerPadding))
                 }

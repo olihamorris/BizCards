@@ -1,5 +1,15 @@
 package com.example.bizcards
 
+/*
+ * BizCards - CardDatabase.kt
+ *
+ * This file sets up the Room database that saves flashcards on the phone,
+ * so the cards are still there after the app is closed.
+ *  - FlashCard:    one card (a term and a definition). It becomes a table in the database.
+ *  - CardDao:      the list of actions the app can do: get all cards, count them, add a card.
+ *  - CardDatabase: the database itself. The whole app shares a single copy of it.
+ */
+
 import android.content.Context
 import androidx.room.Dao
 import androidx.room.Database
