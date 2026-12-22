@@ -1,5 +1,5 @@
 BizCards is an Android flashcard app for studying business and economics terms. You can add your own cards, study them one at a time, and your cards are saved on the phone so they are still there after the app is closed.
-
+<img src="docs/Screenshot_20261222-085300.png" alt="BizCards card list" width="250"> <img src="docs/Screenshot_20261222-085313.png" alt="BizCards study screen" width="250">
 [Software Demo Video](https://youtu.be/V5F1AEzmd1E)
 
 # Development Environment
